@@ -18,5 +18,5 @@ I design and build resilient cyber defense systems—focusing on how security ar
 - 🚧 **`agentic-attack-path-analyzer`** *(Building)* — An open-source graph analyzer that ingests MCP manifests, agent configs, and OAuth/IAM scopes to detect hidden transitive blast radius and lethal tool chains, backed by full ADRs and threat models.
 
 ### 📬 Connect
-- 💼 **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
-- ✉️ **Email:** your.email@example.com
+- 💼 **LinkedIn:** [linkedin.com/in/jared-chan-258a6b194/](https://linkedin.com/in/jared-chan-258a6b194/)
+- ✉️ **Email:** jaredchan0074@gmail.com
