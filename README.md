@@ -1,24 +1,22 @@
 # 🛡️ Chan Jia Le
 
-**Security Engineering Tech Lead | Security Architecture, Exposure Management & AI Security**
+**Security Engineering Tech Lead | Post-AI Cyber Defense, Security Architecture & Exposure Management**
 
-I design and build resilient security systems at enterprise scale—shifting vulnerability and exposure management from reactive ticket queues to deterministic, architecture-driven risk reduction.
+I design and build resilient cyber defense systems—focusing on how security architecture must evolve as AI compresses exploitation windows and introduces non-human, agentic attack surfaces.
 
 ### 🎯 Current Focus
-- 🤖 **Production AI & Agentic Security:** Deterministic guardrails, least-privilege tool scoping, MCP security boundaries, and automated prompt-injection evals.
-- 🕸️ **Attack-Path & Graph Modeling:** Moving beyond flat CVSS triage toward graph-based exposure, identity, and blast-radius prioritization.
-- 📐 **Security Architecture & Systems Rigor:** Threat modeling, Architecture Decision Records (ADRs), and failure-mode engineering for high-reliability security tooling.
+- 🕸️ **Agentic Attack-Path & Blast-Radius Modeling:** Mapping transitive privilege chains across AI agents, MCP tools, and non-human identities before they can be exploited.
+- 🤖 **Post-AI Cyber Defense Architecture:** Separating probabilistic AI reasoning from deterministic security enforcement, verification, and adversarial evaluation.
+- 📐 **Systems & Failure-Mode Rigor:** Threat modeling, Architecture Decision Records (ADRs), and defensive engineering built for failure modes—not just the happy path.
 
 ### ⚡ Engineering Principles
-- 🔒 **Deterministic boundaries over prompt-based hope:** Security invariants belong in code, hooks, and server-side gates—never in prose instructions.
-- 🧱 **Engineer for failure modes, not the happy path:** Idempotency, strict state machines, auditability, and graceful degradation come before features.
-- ✂️ **Ruthless subtraction:** Clear architecture and high signal-to-noise beat bloated abstractions.
+- 🔒 **Deterministic enforcement over prompt-based hope:** Security invariants belong in code, runtime boundaries, and identity scopes—never in prompt text.
+- 📊 **Measurement over vibes:** Guardrails and defensive architectures only count when proven against reproducible adversarial evals.
+- ✂️ **Ruthless subtraction:** Clear trust boundaries and high signal-to-noise beat bloated abstractions.
 
-### 🚀 Public Work (Clean-Room & Open Source)
-- 🚧 **`agent-security-harness`** *(Building)* — Lightweight deterministic policy hooks, approval gates, and prompt-injection evals for AI agents and MCP servers.
-- 📚 **`security-architecture-adrs`** *(Ongoing)* — Sanitized Architecture Decision Records, threat models, and design trade-offs for modern security and AI systems.
-- 🗺️ **`attack-path-graph`** *(Planned)* — Synthetic attack-path and blast-radius prioritization engine for modeling chained exposures.
+### 🚀 Flagship Open-Source Work
+- 🚧 **`agentic-attack-path-analyzer`** *(Building)* — An open-source graph analyzer that ingests MCP manifests, agent configs, and OAuth/IAM scopes to detect hidden transitive blast radius and lethal tool chains, backed by full ADRs and threat models.
 
 ### 📬 Connect
-- 💼 **LinkedIn:** [linkedin.com/in/jared-chan-258a6b194](https://linkedin.com/in/jared-chan-258a6b194)
-- ✉️ **Email:** jaredchan0074@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
+- ✉️ **Email:** your.email@example.com
